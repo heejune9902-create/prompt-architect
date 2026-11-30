@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./secrets/**)",
+      "Bash(rm -rf:*)",
+      "Bash(git push:*)",
+      "Bash(curl:*)",
+      "Bash(wget:*)"
+    ],
+    "ask": [
+      "Edit(./CLAUDE.md)",
+      "Edit(./.claude/**)",
+      "Edit(./evals/heldout/**)",
+      "Edit(./evals/scoring/**)",
+      "Edit(./catalog/**)",
+      "Bash(rm:*)",
+      "Bash(git rm:*)",
+      "Bash(uv add:*)",
+      "Bash(pip install:*)",
+      "Bash(npm install:*)",
+      "Bash(docker:*)",
+      "WebFetch"
+    ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/verify-on-stop.sh\""
+          }
+        ]
+      }
+    ]
+  }
+}

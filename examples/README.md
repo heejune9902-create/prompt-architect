@@ -11,6 +11,11 @@ Prompt Architect의 설계 절차(S0~S7)로 실제 작업용 지침을 만든 �
 
 ## 들어 있는 파일
 
-이 저장소에는 각 키트의 `CLAUDE.md`와 `README.md`만 담았습니다. README가 언급하는 `KICKOFF.md`, `.claude/agents/`, `.claude/settings.json`, `.claude/hooks/` 같은 나머지 파일은 포함하지 않았습니다.
+| 키트 | 파일 |
+| --- | --- |
+| autopack-agent-kit | `CLAUDE.md`, `KICKOFF.md`, `README.md`, `.claude/settings.json`, `.claude/agents/package-verifier.md`, `.claude/agents/catalog-researcher.md`, `.claude/hooks/verify-on-stop.sh` |
+| hypothesis-research-kit | `CLAUDE.md`, `KICKOFF.md`, `README.md` |
+
+`.claude` 폴더는 숨김 폴더라 GitHub 웹에서는 보이지만 압축을 풀거나 복사할 때 빠지기 쉽습니다. 함께 옮겼는지 확인하세요.
 
 예시 문서는 한국어로만 제공합니다.
