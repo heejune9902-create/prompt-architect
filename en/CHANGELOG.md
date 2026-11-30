@@ -1,5 +1,26 @@
 # Changelog
 
+## 2026-11-30 · prompt-architect v3
+
+Incorporates material covered in the November reports. The catalog grows from 19 to 20 modules.
+
+### New module
+
+| Module | Changes |
+| --- | --- |
+| M20 Designing multi-agent division of labor | When the work will be split among subagents, first write the subtasks, their inputs and outputs, the dependency order, and who merges the results. Check design and execution separately; subagents return only summaries and evidence locations. Record the number of calls. M18 decides first whether to split at all. |
+
+### Other updates
+
+- **M03**: When the model decides when to compact, state the timing criterion (e.g., context about 80–85% full). Keep compacted content with a number or tag instead of deleting it.
+- **M07**: Use an allowlist for outgoing destinations, not only for incoming input. (11/18 SPILLWAY) If a "backward-compatible" tool update widens the input schema, get approval again. (11/25 SchemaCaps)
+- **M12**: Mark a "premature conclusion" when several candidates remain but one is chosen without new evidence. (11/26 RLVB)
+- **M14**: Distinguish material relevant to the question from material that fully supports the conclusion. If a link is missing, say the question cannot be answered.
+- **M19**: Keep lessons as separate items instead of merging them into summaries. Re-test the right amount of memory per model and confirm that saving actually works. (11/23 IBM memory capacity) The M03/M19 conflict rule was revised.
+- **Testing procedure**: Add a smoke test with 1–2 inputs before re-running the full evaluation after a fix. (11/30 HoMe)
+- **Other**: Three rows added to the symptom table and item 18 added to the quality gate.
+- **Examples**: Added two instruction kits built with this skill under `examples/` (Korean only).
+
 ## 2026-11-13 · prompt-architect v2
 
 Incorporates material covered in the daily reports from 2026-10-12 through 2026-11-13. The catalog grows from 16 to 19 modules.
